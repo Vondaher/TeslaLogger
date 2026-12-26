@@ -261,7 +261,7 @@ Supercharger AU-Tamworth NSW,-31.10165,150.91713
 Supercharger-V4 AU-Taree NSW,-31.9079,152.46185
 Supercharger-V4 AU-Tenterfield NSW,-29.05606,152.01767
 Supercharger AU-The Star NSW,-33.8684,151.19528
-Supercharger-V3 AU-Thrumster NSW,-31.45786,152.82686
+Supercharger-V3 AU-Thrumster NSW,-31.45776,152.82683
 Supercharger-V3 AU-Toombul QLD,-27.40924,153.06158
 Supercharger AU-Toowoomba QLD,-27.57806,151.94667
 Supercharger-V3 AU-Townsville QLD,-19.31517,146.72454
@@ -13463,7 +13463,7 @@ Electra CH-Zürich Förrlibuckstrasse,47.39168,8.5165
 Electra DE-Augsburg Haunstetter Straße,48.3471,10.90502
 Electra DE-Aurich Korbweidenstraße,53.45056,7.50673
 Electra DE-Autohof Cloppenburg,52.8272,8.00026,25
-Electra DE-Autohof Gramschatzer Wald,49.91243,10.00036,15
+Electra DE-Autohof Gramschatzer Wald,49.9125,10.00026,18
 Electra DE-Autohof Gramschatzer Wald,49.9126,9.99987,18
 Electra DE-Autohof Mühldorf,48.27283,12.55063
 Electra DE-Autohof Neuberg,50.18235,9.0081,20
@@ -26799,6 +26799,8 @@ MOYA PL-Podlas Trasa Bohaterów Bitwy Warszawskiej,51.73577,20.2306
 MOYA PL-Radomsko Portowa,51.08415,19.37953
 MOYA PL-Suwałki Poddubówek,54.04742,22.88837
 
+MVM HU-Halászaranyosi pihenő,47.72873,19.91904
+
 MVV DE-Abtsgmünd Osteren,48.89638,10.00866
 MVV DE-Brühl Am Schrankenbuckel,49.40612,8.53205
 MVV DE-Brühl Anton-Langlotz-Straße,49.4074,8.53716
@@ -27193,6 +27195,7 @@ NOXO PL-Bełk Główna,50.13117,18.6888
 NOXO PL-Oświęcim Leszczyńskiej,50.0288,19.19825
 NOXO PL-Zator aleja 3 Maja,49.99902,19.41252
 
+NRMA AU-Albury NSW Kiewa St,-36.08385,146.91484
 NRMA AU-Armidale NSW Marsh St,-30.51188,151.66967
 NRMA AU-Balranald NSW Market St,-34.63953,143.5647
 NRMA AU-Batemans Bay NSW Visitor Information Centre,-35.70854,150.17535
@@ -27200,6 +27203,7 @@ NRMA AU-Berri SA Ahern Street,-34.28558,140.60364
 NRMA AU-Brewarrina NSW Bathurst St,-29.96068,146.85778
 NRMA AU-Coonabarabran NSW Newell Highway,-31.27889,149.27926
 NRMA AU-Coonamble NSW Skillmans Ln,-30.95276,148.38794
+NRMA AU-Ewingsdale NSW Ewingsdale Rd,-28.6363,153.55333
 NRMA AU-Glen Innes NSW Sommerlad Ln,-29.73844,151.7363
 NRMA AU-Gunnedah NSW Kepreotes Carpark,-30.97787,150.25111
 NRMA AU-Hay NSW Moppett St,-34.50888,144.84284
@@ -27213,8 +27217,11 @@ NRMA AU-Narrandera NSW Twynam St,-34.74654,146.55006
 NRMA AU-Parkes NSW Dalton St,-33.13721,148.17267
 NRMA AU-Picton NSW Walton Ln,-34.16824,150.61097
 NRMA AU-Pokolbin NSW Broke Rd,-32.77339,151.29826
+NRMA AU-Tanunda SA John St,-34.52476,138.9583
 NRMA AU-Temora NSW De Boos St,-34.44606,147.53432
+NRMA AU-Thrumster NSW John Oxley Dr,-31.45807,152.8274,16
 NRMA AU-Walgett NSW Neilly Street,-30.02075,148.11777
+NRMA AU-Wallsend NSW Cowper St,-32.9027,151.66978
 NRMA AU-West Wyalong NSW Shire St,-33.92383,147.20345
 NRMA AU-Young NSW Lovell St,-34.31177,148.29507
 
@@ -30664,6 +30671,7 @@ SW-Konstanz DE-Konstanz Obere Laube,47.66058,9.1716
 SW-Konstanz DE-Konstanz Rheingutstraße,47.66737,9.16623
 SW-Konstanz DE-Konstanz Untere Laube,47.66312,9.17191
 SW-Kufstein AT-Kufstein Fischergries,47.58518,12.16837
+SW-Kufstein AT-Westendorf Peter-Neuschmid-Straße,47.4318,12.21352
 SW-Köflach AT-Köflach Stadtwerkgasse,47.06054,15.07832
 SW-Landshut DE-Landshut Isargestade,48.53986,12.15252
 SW-Langen DE-Langen Liebigstraße,49.99428,8.65773
@@ -32875,6 +32883,7 @@ Wirelane DE-Lüdenscheid Kölner Str,51.21608,7.62664
 Wirelane DE-Lütetsburg Landstraße,53.60104,7.2532
 Wirelane DE-Maierhöfen Kirchweg,47.6524,10.0507
 Wirelane DE-Mainz Carl-Zeiss-Straße,49.963,8.26513
+Wirelane DE-Mainz Mombacher Straße,50.0061,8.25208
 Wirelane DE-Markt Schwaben Schloßplatz,48.19107,11.8677
 Wirelane DE-Marsberg Diemelbogen,51.45618,8.8485
 Wirelane DE-Marsberg Dütlingstalweg,51.45467,8.83673
@@ -32919,6 +32928,7 @@ Yasno UA-Lviv Lypynskoho St,49.86409,24.04402
 
 yurika AU-Cooroy QLD Cooroy Station,-26.4171,152.91139
 yurika AU-Hamilton QLD MacArthur Avenue,-27.44437,153.08395
+yurika AU-Helensvale QLD Town Centre Dr,-27.92357,153.33894
 yurika AU-Miriam Vale QLD Blomfield Street,-24.32729,151.56046
 yurika AU-North Lakes QLD Westfield,-27.24326,153.01583
 
